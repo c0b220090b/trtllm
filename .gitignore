@@ -3,3 +3,4 @@ serve/run/
 *.pt
 *.safetensors
 __pycache__/
+*:Zone.Identifier
